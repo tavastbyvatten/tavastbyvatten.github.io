@@ -9,7 +9,7 @@ const pageHasLoaded = 'DOMContentLoaded';
 const imageAltClass = 'img_alt';
 
 
-const defaultSiteLanguage = 'sv';
+const defaultSiteLanguage = '<no value>';
 const baseURL = 'https://tavastbyvatten.fi/';
 const searchFieldClass = '.search_field';
 const searchClass = '.search';
@@ -47,7 +47,7 @@ function elem(selector, parent = document){
 
 function elems(selector, parent = document) {
   let elems = parent.querySelectorAll(selector);
-  return elems.length ? elems : false;
+  return elems;
 }
 
 function pushClass(el, targetClass) {
